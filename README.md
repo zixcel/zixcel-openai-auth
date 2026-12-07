@@ -6,7 +6,7 @@ Transport-independent `OpenAI` account authorization core with typed browser/dev
 
 ```toml
 [dependencies]
-zixcel-openai-auth = "0.10.0"
+zixcel-openai-auth = "0.10.1"
 ```
 
 This dependency uses crates.io; no private registry is required.
@@ -27,7 +27,7 @@ let _profile = OpenAiAuthProfile::codex_managed();
 
 ## Features and requirements
 
-Requires Rust 1.95 or newer. Other release candidates in this batch require Rust 1.97 or newer.
+Requires Rust 1.95 or newer.
 
 ## Boundaries
 
